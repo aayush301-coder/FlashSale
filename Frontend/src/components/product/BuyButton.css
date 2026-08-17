@@ -1,0 +1,61 @@
+.buy-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, var(--red-light), var(--red));
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 0.04em;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.buy-button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.buy-button:active {
+  transform: translateY(0);
+}
+
+.buy-icon {
+  width: 16px;
+  height: 16px;
+}
+.buy-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.buy-button--success {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.buy-button--error {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+}
+
+.buy-button--soldout,
+.buy-button--ended {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-muted);
+}
+
+.buy-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: buy-spin 0.7s linear infinite;
+}
+
+@keyframes buy-spin {
+  to { transform: rotate(360deg); }
+}

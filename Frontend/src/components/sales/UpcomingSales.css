@@ -1,0 +1,43 @@
+.upcoming-sales {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.upcoming-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.upcoming-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.upcoming-view-all {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--yellow);
+}
+
+.upcoming-view-all:hover {
+  text-decoration: underline;
+}
+
+.upcoming-list {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+.upcoming-list::-webkit-scrollbar { height: 4px; }
+.upcoming-list::-webkit-scrollbar-track { background: transparent; }
+.upcoming-list::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 2px;
+}

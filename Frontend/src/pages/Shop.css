@@ -1,0 +1,125 @@
+.shop-page {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.shop-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+.shop-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.shop-title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.shop-search {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  max-width: 480px;
+  min-width: 260px;
+}
+
+.shop-search input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+.shop-search input:focus {
+  outline: none;
+  border-color: var(--yellow);
+}
+
+.shop-search button {
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  background: var(--yellow);
+  color: #1a1200;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.shop-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.shop-cat-btn {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  transition: all 0.2s ease;
+}
+
+.shop-cat-btn:hover {
+  color: var(--text-primary);
+}
+
+.shop-cat-btn.active {
+  background: var(--yellow);
+  color: #1a1200;
+  border-color: var(--yellow);
+}
+
+.shop-status {
+  color: var(--text-secondary);
+  padding: 32px 0;
+  text-align: center;
+}
+
+.shop-status--error {
+  color: var(--red-light);
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.shop-load-more {
+  display: block;
+  margin: 32px auto 0;
+  padding: 12px 28px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.shop-load-more:hover {
+  border-color: var(--yellow);
+  color: var(--yellow);
+}
+
+@media (max-width: 640px) {
+  .shop-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+}

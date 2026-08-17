@@ -1,0 +1,46 @@
+.category-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px 0;
+}
+
+.category-strip-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.category-strip-header h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.category-strip-link {
+  font-size: 0.82rem;
+  color: var(--yellow);
+  font-weight: 600;
+}
+
+.category-strip-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.category-strip-chip {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.category-strip-chip:hover {
+  border-color: var(--yellow);
+  color: var(--yellow);
+}
